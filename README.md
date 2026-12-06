@@ -27,3 +27,4 @@ easy to extend with new rooms or endings.
 ## License
 
 MIT — see [LICENSE](LICENSE).
+- Played and tested in GitHub Codespaces.
